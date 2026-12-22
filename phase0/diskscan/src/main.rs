@@ -6,10 +6,10 @@ enum Entry {
 impl Entry {
     fn size(&self) -> u64 {
         match self {
-            Entry::File => self.size,
-            Entry::Dir => {
-                let mut total = self.size;
-                for child in self.children {
+            Entry::File { size: s } => *s,
+            Entry::Dir { children: c } => {
+                let mut total = 0;
+                for child in c {
                     total += child.size()
                 }
                 total
