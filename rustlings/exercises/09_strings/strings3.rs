@@ -1,5 +1,3 @@
-use std::ops::Add;
-
 fn trim_me(input: &str) -> &str {
     // TODO: Remove whitespace from both ends of a string.
     input.trim()
