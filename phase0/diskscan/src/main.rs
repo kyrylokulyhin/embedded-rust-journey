@@ -19,3 +19,5 @@ impl Entry {
 }
 
 fn main() {}
+
+fn walk(path: &Path) -> io::Result<Entry> {}

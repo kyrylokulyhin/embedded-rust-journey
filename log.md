@@ -1,6 +1,12 @@
+# 23.12.2026
+
+Rustlings 8-9
+Chapter 8.
+
 # 22.12.2026
 
-Rustlings 3-6
+Rustlings 3-6-7
+Chapter 7.
 
 # 21.12.2026
 
